@@ -38,6 +38,7 @@
     xlogo: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8L17.8 3Zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5Z"/></svg>',
     youtube: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.4-1.6.5-3.2.5-4.8s-.1-3.2-.5-4.8ZM9.7 15.1V8.9L15.5 12l-5.8 3.1Z"/></svg>',
     whatsapp: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.4 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2Zm0 1.8a8 8 0 1 1-4.1 14.9l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 0 1 12 4Z"/><path fill="currentColor" d="M8.9 7.4c.2-.4.4-.4.6-.4h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.3 0 .6.4.7 1 1.4 1.6 1.9.7.6 1.3.9 1.9 1.1.2.1.4.1.5-.1l.7-.8c.2-.2.3-.2.6-.1l1.8.9c.3.1.4.2.5.3 0 .2 0 .9-.3 1.5-.3.6-1.4 1.2-2 1.2-.5.1-1.2.2-3.7-.9-3-1.3-4.8-4.4-5-4.6-.1-.2-1.2-1.6-1.2-3.1 0-1.4.7-2.1 1-2.4Z"/></svg>',
+    telegram: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.4 3.6 2.9 10.8c-1.2.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.1.9.8.9.5 0 .7-.2 1-.5l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.6ZM9 13.4l9-5.7c.4-.3.8-.1.5.2l-7.6 6.9-.3 3.2L9 13.4Z"/></svg>',
     logo: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 19 9.6 4.6a1 1 0 0 1 1.8 0L13.5 8.6 9 19H2Z"/><path fill="currentColor" d="M11.5 19 15.6 10.4a1 1 0 0 1 1.8 0L22 19H11.5Z" opacity=".9"/></svg>'
   };
   window.ICONS = ICONS;
@@ -119,10 +120,10 @@
         <li class="nav__item has-dd">
           <a class="nav__link" href="product.html"${cur("product")} aria-haspopup="true">Product <svg class="chev" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.4"><path d="m1 1 4 4 4-4"/></svg></a>
           <div class="dropdown" role="menu">
-            <a href="product.html#automations"><span class="dd-ico" style="background:var(--violet)">${ICONS.flow}</span><span><strong>AI Automations</strong><span class="d">Workflows that run your ops 24/7</span></span></a>
-            <a href="product.html#agents"><span class="dd-ico" style="background:var(--pink)">${ICONS.bot}</span><span><strong>AI Agents</strong><span class="d">Assistants that answer, qualify and book</span></span></a>
-            <a href="product.html#websites"><span class="dd-ico" style="background:var(--mint)">${ICONS.globe}</span><span><strong>Websites</strong><span class="d">Fast, beautiful sites that convert</span></span></a>
-            <a href="product.html#integrations"><span class="dd-ico" style="background:var(--canary)">${ICONS.plug}</span><span><strong>Integrations</strong><span class="d">Connect the tools you already use</span></span></a>
+            <a href="product.html#faq-bots"><span class="dd-ico" style="background:var(--violet)">${ICONS.bot}</span><span><strong>AI FAQ bots</strong><span class="d">Answer every customer question in seconds</span></span></a>
+            <a href="product.html#community"><span class="dd-ico" style="background:var(--pink)">${ICONS.users}</span><span><strong>Community bots</strong><span class="d">Welcome, verify and protect your groups</span></span></a>
+            <a href="product.html#sales"><span class="dd-ico" style="background:var(--mint)">${ICONS.calendar}</span><span><strong>Sales &amp; booking bots</strong><span class="d">Turn chats into leads, orders and bookings</span></span></a>
+            <a href="product.html#mini-apps"><span class="dd-ico" style="background:var(--canary)">${ICONS.layers}</span><span><strong>Mini Apps</strong><span class="d">Full apps that open right inside Telegram</span></span></a>
           </div>
         </li>
         <li class="nav__item has-dd">
@@ -130,7 +131,7 @@
           <div class="dropdown dropdown--one" role="menu">
             <a href="about.html"><span class="dd-ico" style="background:var(--cream)">${ICONS.users}</span><span><strong>About us</strong><span class="d">The people behind the bots</span></span></a>
             <a href="about.html#values"><span class="dd-ico" style="background:var(--cream)">${ICONS.sparkle}</span><span><strong>How we work</strong><span class="d">Principles we build by</span></span></a>
-            <a href="index.html#results"><span class="dd-ico" style="background:var(--cream)">${ICONS.chart}</span><span><strong>Who we help</strong><span class="d">Built for Malaysian SMEs</span></span></a>
+            <a href="index.html#results"><span class="dd-ico" style="background:var(--cream)">${ICONS.chart}</span><span><strong>Who we help</strong><span class="d">Malaysian businesses &amp; communities</span></span></a>
           </div>
         </li>
         <li class="nav__item"><a class="nav__link" href="blog.html"${cur("blog")}>Blog</a></li>
@@ -139,7 +140,7 @@
       </ul>
       <div class="nav__actions">
         <a href="contact.html" data-wa-link class="btn btn--sm btn--pearl hide-md"><span data-icon="whatsapp" style="width:16px"></span>WhatsApp us</a>
-        <a href="contact.html#audit" class="btn btn--sm btn--ink">Get free AI audit</a>
+        <a href="contact.html#audit" class="btn btn--sm btn--ink">Plan my bot</a>
         <button class="nav__burger" aria-label="Open menu" aria-expanded="false"><span></span></button>
       </div>
     </div>
@@ -150,7 +151,7 @@
     <a class="m-link" href="about.html">About us ${ICONS.chev.replace("<svg", '<svg width="18"')}</a>
     <a class="m-link" href="blog.html">Blog ${ICONS.chev.replace("<svg", '<svg width="18"')}</a>
     <a class="m-link" href="contact.html">Contact ${ICONS.chev.replace("<svg", '<svg width="18"')}</a>
-    <div class="m-actions"><a href="contact.html" data-wa-link class="btn btn--pearl"><span data-icon="whatsapp" style="width:18px"></span>WhatsApp us</a><a href="contact.html#audit" class="btn btn--ink">Get free AI audit</a></div>
+    <div class="m-actions"><a href="contact.html" data-wa-link class="btn btn--pearl"><span data-icon="whatsapp" style="width:18px"></span>WhatsApp us</a><a href="contact.html#audit" class="btn btn--ink">Plan my bot</a></div>
   </div>`;
 
   const footer = `
@@ -158,28 +159,28 @@
     <section class="footer-cta">
       <div class="footer-cta__glow"></div>
       <div class="container" style="position:relative">
-        <h2 class="display reveal">Put <span class="grad-text--warm">AI agents</span> to work for your business</h2>
+        <h2 class="display reveal">Put an <span class="grad-text--warm">AI Telegram bot</span> to work for your business</h2>
         <form class="capture capture--dark reveal" data-delay="1" data-capture>
-          <input type="text" placeholder="What would you like to automate?" aria-label="What would you like to automate?" maxlength="300">
+          <input type="text" placeholder="What should your Telegram bot do?" aria-label="What should your Telegram bot do?" maxlength="300">
           <button class="btn btn--white" type="submit"><span data-icon="whatsapp" style="width:18px"></span>WhatsApp us</button>
         </form>
-        <p class="capture-note reveal" data-delay="2">Free 30-minute AI audit · We reply on WhatsApp within the hour</p>
+        <p class="capture-note reveal" data-delay="2">Free 30-minute bot consultation · We reply on WhatsApp within the hour</p>
       </div>
     </section>
     <div class="container">
       <div class="footer-links">
         <div>
           <a href="index.html" class="logo" style="color:#fff">${ICONS.logo}<span>ashetag</span></a>
-          <p class="footer-blurb">An AI automation and web studio. We build the agents, workflows and websites that let small teams operate like big ones.</p>
+          <p class="footer-blurb">An AI Telegram bot studio from Malaysia. We build and manage the bots that answer your customers, run your communities and capture every lead, day and night.</p>
         </div>
         <div><h4>Services</h4><ul>
-          <li><a href="product.html#automations">AI Automations</a></li><li><a href="product.html#agents">AI Agents</a></li>
-          <li><a href="product.html#websites">Websites</a></li><li><a href="product.html#integrations">Integrations</a></li><li><a href="product.html#pricing">Pricing</a></li></ul></div>
+          <li><a href="product.html#faq-bots">AI FAQ bots</a></li><li><a href="product.html#community">Community bots</a></li>
+          <li><a href="product.html#sales">Sales &amp; booking bots</a></li><li><a href="product.html#mini-apps">Mini Apps</a></li><li><a href="product.html#pricing">Pricing</a></li></ul></div>
         <div><h4>Company</h4><ul>
           <li><a href="about.html">About us</a></li><li><a href="about.html#team">Team</a></li>
           <li><a href="about.html#careers">Careers<span class="hire">We're hiring</span></a></li><li><a href="contact.html">Contact</a></li></ul></div>
         <div><h4>Resources</h4><ul>
-          <li><a href="blog.html">Blog</a></li><li><a href="blog-post.html">Automation playbook</a></li>
+          <li><a href="blog.html">Blog</a></li><li><a href="blog-post.html">Telegram bot playbook</a></li>
           <li><a href="index.html#results">Use cases</a></li><li><a href="contact.html#faq">FAQ</a></li></ul></div>
         <div><h4>Socials</h4><ul>
           <li><a href="#" style="display:inline-flex;gap:8px;align-items:center"><span style="width:14px;display:inline-block">${ICONS.xlogo}</span>Twitter / X</a></li>
@@ -209,7 +210,7 @@
     if (!w) window.location.href = url;
     return url;
   };
-  const waText = "Hi Ashetag! 👋 I'd like to book a free AI audit for my business. Could you tell me more?";
+  const waText = "Hi Ashetag! 👋 I'd like a free consultation about an AI Telegram bot for my business. Could you tell me more?";
   const WA_URL = waLink(waText);
   document.querySelectorAll("[data-wa-link]").forEach((a) => {
     a.href = waLink(a.dataset.waText || waText); a.target = "_blank"; a.rel = "noopener";
@@ -223,7 +224,7 @@
           <span class="wa-teaser__av">${ICONS.logo}</span>
           <span>
             <span class="wa-teaser__name">Ashetag <i></i><em>Online</em></span>
-            <span class="wa-teaser__msg">Hi there 👋 Curious what AI could automate for your business? Chat with us on WhatsApp.</span>
+            <span class="wa-teaser__msg">Hi there 👋 Curious what an AI Telegram bot could do for your business? Chat with us on WhatsApp.</span>
           </span>
         </a>
         <button class="wa-teaser__x" aria-label="Dismiss">${ICONS.x}</button>
@@ -330,13 +331,13 @@
   const feed = document.querySelector("[data-feed]");
   if (feed) {
     const items = [
-      { n: "ElevenLabs voice agent", p: "Dental clinic · Patient call answered", t: "Appointment booked", bg: "#ffd7f0", c: "#e8400d", i: "calendar" },
-      { n: "n8n invoice flow", p: "Wholesale distributor · Synced to Xero", t: "Invoice processed", bg: "#b7efb2", c: "#2bc46a", i: "db" },
-      { n: "Webflow website", p: "Design studio · 98 Lighthouse score", t: "Site deployed", bg: "#e2ddfd", c: "#7b61ff", i: "globe" },
-      { n: "Claude lead qualifier", p: "Real estate agency · Scored & routed", t: "Lead qualified", bg: "#ffef99", c: "#e8a10d", i: "users" },
-      { n: "OpenAI intake summary", p: "Law firm · Summary sent to Slack", t: "Case summarised", bg: "#cdeeff", c: "#1e88e5", i: "chat" },
-      { n: "Make cart recovery", p: "Online store · Follow-up sent", t: "Revenue recovered", bg: "#ffe1c7", c: "#e8400d", i: "cart" },
-      { n: "Gemini support agent", p: "Clinic network · Ticket resolved", t: "Ticket resolved", bg: "#b7efb2", c: "#2bc46a", i: "bot" }
+      { n: "FAQ bot", p: "Bakery · Sunday hours question answered at 2am", t: "Answered in 2s", bg: "#cdeeff", c: "#229ed9", i: "telegram" },
+      { n: "Community bot", p: "Investors group · 12 new members verified", t: "Members onboarded", bg: "#ffd7f0", c: "#e8400d", i: "users" },
+      { n: "Booking bot", p: "Tuition centre · Trial class booked", t: "Booking confirmed", bg: "#b7efb2", c: "#2bc46a", i: "calendar" },
+      { n: "Lead bot", p: "Property agent · Buyer saved to Google Sheets", t: "Lead captured", bg: "#ffef99", c: "#e8a10d", i: "db" },
+      { n: "Anti-spam guard", p: "Hobby community · 37 scam links removed", t: "Spam blocked", bg: "#e2ddfd", c: "#7b61ff", i: "shield" },
+      { n: "Order bot", p: "Online store · Order #2291 status sent", t: "Order updated", bg: "#ffe1c7", c: "#e8400d", i: "cart" },
+      { n: "Channel broadcast", p: "Café · Weekend promo sent to subscribers", t: "Broadcast sent", bg: "#cdeeff", c: "#229ed9", i: "chat" }
     ];
     const row = (it) => `<div class="app-row"><span class="cb"></span><span class="av" style="background:${it.bg}">${ICONS[it.i]}<i class="mini" style="background:${it.c}"></i></span><span class="meta"><b>${it.n}</b><span>${it.p}</span></span><span class="tag">${it.t}<i style="background:${it.c}"></i></span></div>`;
     let idx = 4;
@@ -484,7 +485,7 @@
       e.preventDefault();
       const input = f.querySelector("input");
       const val = (input && input.value.trim()) || "";
-      openWA("Hi Ashetag! 👋 I'd like a free AI audit for my business." + (val ? `\n\nWhat I'd like to automate: ${val}` : ""));
+      openWA("Hi Ashetag! 👋 I'd like a free consultation about an AI Telegram bot." + (val ? `\n\nWhat I'd like the bot to do: ${val}` : ""));
       if (input) input.value = "";
       window.toast("Opening WhatsApp…");
     });
@@ -501,15 +502,15 @@
       const interests = [...cform.querySelectorAll("input[name=interest]:checked")].map((c) => c.nextElementSibling.textContent.trim());
       const budget = cform.querySelector("input[name=budget]:checked");
       const lines = [
-        "Hi Ashetag! 👋 I'd like to book a free AI audit.",
+        "Hi Ashetag! 👋 I'd like to book a free Telegram bot consultation.",
         "",
         `Name: ${v("name")}`,
         v("company") && `Company: ${v("company")}`,
-        `Team size: ${v("size")}`,
+        `Customers / members: ${v("size")}`,
         interests.length && `Interested in: ${interests.join(", ")}`,
         budget && `Budget: ${budget.nextElementSibling.textContent.trim()}`,
         "",
-        "What's eating up our time:",
+        "What we'd like the bot to do:",
         v("message"),
       ];
       return lines.filter((l) => l !== false && l !== 0 && l !== null && l !== undefined).join("\n").replace(/\n{3,}/g, "\n\n");
